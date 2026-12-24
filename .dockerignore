@@ -1,0 +1,17 @@
+.git
+.github
+.next
+.vercel
+.vscode
+.env*
+!.env.example
+node_modules
+checkpoint-1
+checkpoint-2
+docs
+e2e
+playwright-report
+test-results
+*.tsbuildinfo
+.DS_Store
+deploy
